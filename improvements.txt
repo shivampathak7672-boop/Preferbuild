@@ -1,0 +1,6 @@
+1. make new projects/gallry page
+2.improve dark mode stylings
+3.add back ground pics for remaining ones.
+4.improve/chsnge threejs animation
+5.review all the text content oncce, and run through gpt for typos and verbos
+6.see where to put images.
